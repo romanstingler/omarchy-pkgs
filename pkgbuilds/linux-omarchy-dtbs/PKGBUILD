@@ -11,7 +11,7 @@ _kernel=linux-omarchy
 # audio nodes cannot block sync_state().
 _kernel_min=7.3.6-25
 pkgver=7.3
-pkgrel=100
+pkgrel=101
 pkgdesc="Device trees and hardware IDs for the Snapdragon laptops on $_kernel"
 url='https://omarchy.org'
 arch=(aarch64)
@@ -193,6 +193,7 @@ source=(
   x1p64100-dell-inspiron-14-plus-5441.json
   x1p64100-microsoft-denali.json
   0100-arm64-dts-qcom-glymur-asus-zenbook-a16-Enable-WCD9378.patch
+  0101-arm64-dts-qcom-glymur-a16-add-displayport-audio.patch
 )
 b2sums=('3958fea31ee1141c79ccb01ef8dea9402c9dbc44876698dab92679a017208ac620da1da35b39d7254ab667804e44130c060a924eecb04f97da8e74df08ae2a08'
         'a3b64101fdb36d227c55540601256445ec8853398a8fc2944c4267931f116e0be66cc4dab9456ed32a98b14e7654085fbc55f54a0d81bc2a032007beddb7fcbd'
@@ -368,7 +369,8 @@ b2sums=('3958fea31ee1141c79ccb01ef8dea9402c9dbc44876698dab92679a017208ac620da1da
         '8ece8af166c267f415257af6f8a57063a13107769e10b8734c1ffedad7f67d9e831b70ff2ec71141305ecc705ee1c18f45a3f0fcd1ae609bb2380a69bcaa68b8'
         '3c214b980e1e7a271fc83e89559045cd9f36a26fc66fe453015fcc14f6955925cf858d2e504b9a7a84af490f08becee46e7b4c7acdaf6b3edefc4d6d30da6400'
         '8a6b19a6b9c595e0310f354273dc2fdaf796b350ac7d674548f08923b6f39fe6065d7849cc5be8ec5c8c2a71034523a32c04192572de654369c84ef4e3bd00eb'
-        'eb597eb56f74770023c86b69618a8764eebda54315ca19f4bbeb8aaf559f43855bee06eebf279b1f1a8be2d8f2b062de56967785a79dbd3fa2c3430da02422e3')
+        'eb597eb56f74770023c86b69618a8764eebda54315ca19f4bbeb8aaf559f43855bee06eebf279b1f1a8be2d8f2b062de56967785a79dbd3fa2c3430da02422e3'
+        '770af173a669d3974c3caaa92c7b734c8d226f573a9dde835c33abd1f8b69bdcf5ae05ea80a448a74db97d0ca5e9793f21ff04e99b482427af32c09cc94f3bd5')
 
 # A copy of the headers' tree sources, with this recipe's patches applied:
 # a new laptop's tree, or a fix to one the kernel ships. A patch the kernel's
